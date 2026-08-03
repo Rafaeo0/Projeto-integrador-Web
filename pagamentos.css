@@ -1,0 +1,289 @@
+.container{
+    width:80%;
+    margin:50px auto;
+}
+
+.container h1{
+    color:white;
+    font-size:60px;
+    font-weight:500;
+    margin-bottom:50px;
+}
+
+/* CARD */
+
+.pagamento{
+    width:100%;
+    max-width:1000px;
+    border:2px solid white;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+/* ESCONDE O RADIO */
+
+.pagamento input{
+    display:none;
+}
+
+/* LABEL */
+
+.metodo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:28px;
+    cursor:pointer;
+    transition:.35s;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.metodo:last-child{
+    border-bottom:none;
+}
+
+/* HOVER */
+
+.metodo:hover{
+    background:#091a34;
+    transform:translateX(8px);
+}
+
+/* LADO ESQUERDO */
+
+.lado-esquerdo{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+/* RADIO */
+
+.radio{
+    width:38px;
+    height:38px;
+    border:3px solid white;
+    border-radius:50%;
+    position:relative;
+    transition:.35s;
+}
+
+.radio::after{
+    content:"";
+    position:absolute;
+    width:16px;
+    height:16px;
+    background:#00AEEF;
+    border-radius:50%;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0);
+    transition:.35s;
+}
+
+/* ÍCONES */
+
+.lado-esquerdo i{
+    font-size:48px;
+    color:white;
+    transition:.35s;
+}
+
+/* TEXTO */
+
+.texto h2{
+    font-size:22px;
+    margin-bottom:4px;
+}
+
+.texto p{
+    color:#cfcfcf;
+    font-size:14px;
+}
+
+/* CHECK */
+
+.check{
+    font-size:28px;
+    color:#00AEEF;
+    opacity:0;
+    transform:scale(.5);
+    transition:.35s;
+}
+
+/* PIX */
+
+#pix:checked + .metodo{
+    background:#091a34;
+    border-left:6px solid #00AEEF;
+    box-shadow:0 0 20px rgba(0,174,239,.25);
+}
+
+#pix:checked + .metodo .radio{
+    border-color:#00AEEF;
+}
+
+#pix:checked + .metodo .radio::after{
+    transform:translate(-50%,-50%) scale(1);
+}
+
+#pix:checked + .metodo .lado-esquerdo i{
+    color:#00AEEF;
+    transform:scale(1.08);
+}
+
+#pix:checked + .metodo .check{
+    opacity:1;
+    transform:scale(1);
+}
+
+/* BOLETO */
+
+#boleto:checked + .metodo{
+    background:#091a34;
+    border-left:6px solid #00AEEF;
+    box-shadow:0 0 20px rgba(0,174,239,.25);
+}
+
+#boleto:checked + .metodo .radio{
+    border-color:#00AEEF;
+}
+
+#boleto:checked + .metodo .radio::after{
+    transform:translate(-50%,-50%) scale(1);
+}
+
+#boleto:checked + .metodo .lado-esquerdo i{
+    color:#00AEEF;
+    transform:scale(1.08);
+}
+
+#boleto:checked + .metodo .check{
+    opacity:1;
+    transform:scale(1);
+}
+
+/* CARTÃO */
+
+#cartao:checked + .metodo{
+    background:#091a34;
+    border-left:6px solid #00AEEF;
+    box-shadow:0 0 20px rgba(0,174,239,.25);
+}
+
+#cartao:checked + .metodo .radio{
+    border-color:#00AEEF;
+}
+
+#cartao:checked + .metodo .radio::after{
+    transform:translate(-50%,-50%) scale(1);
+}
+
+#cartao:checked + .metodo .lado-esquerdo i{
+    color:#00AEEF;
+    transform:scale(1.08);
+}
+
+#cartao:checked + .metodo .check{
+    opacity:1;
+    transform:scale(1);
+}
+
+/* BOTÃO */
+
+.btn-finalizar{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    margin-top:60px;
+    width:340px;
+    height:60px;
+    border:none;
+    border-radius:10px;
+    background:#0067D8;
+    color:white;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-finalizar:hover{
+    background:#0087ff;
+    transform:translateY(-3px);
+    box-shadow:0 0 18px rgba(0,174,239,.4);
+}
+
+.texto h2{
+    color: white;
+    font-size:22px;
+    margin-bottom:4px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width:760px){
+
+    .container{
+        width:100%;
+        padding:20px;
+        margin:20px 0;
+    }
+
+    .container h1{
+        font-size:36px;
+        margin-bottom:30px;
+    }
+
+    .pagamento{
+        width:100%;
+    }
+
+    .metodo{
+        padding:20px;
+        align-items:flex-start;
+    }
+
+    .lado-esquerdo{
+        gap:15px;
+        align-items:flex-start;
+    }
+
+    .lado-esquerdo i{
+        font-size:36px;
+    }
+
+    .radio{
+        width:30px;
+        height:30px;
+    }
+
+    .radio::after{
+        width:12px;
+        height:12px;
+    }
+
+    .texto h2{
+        font-size:18px;
+    }
+
+    .texto p{
+        font-size:13px;
+    }
+
+    .check{
+        font-size:22px;
+        margin-left:15px;
+    }
+
+    .btn-finalizar{
+        width:100%;
+        height:55px;
+        margin-top:35px;
+        font-size:18px;
+    }
+
+}

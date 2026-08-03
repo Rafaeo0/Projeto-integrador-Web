@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="capacetes.css">
+
+    <title>Capacetes</title>
+</head>
+<body>
+
+    <header>
+
+    <nav>
+
+        <div class="logo">
+            <a href="home.html">
+                <img src="img/logo.png" alt="CapCode">
+            </a>
+        </div>
+
+        <ul class="menu">
+            <li><a href="capacetes.html" class="ativo">Capacetes</a></li>
+            <li><a href="como_funciona.html">Como funciona</a></li>
+            <li><a href="sobre_nos.html">Sobre nós</a></li>
+            <li><a href="suporte.html">Suporte</a></li>
+        </ul>
+
+        <div class="icones">
+            <a href="carrinho.html"><i class="bi bi-cart2"></i></a>
+            <a href="#"><i class="bi bi-person"></i></a>
+        </div>
+
+    </nav>
+
+</header>
+
+    <main class="pagina-capacetes">
+
+    <aside class="filtros">
+
+        <p class="caminho">
+            Início / Capacetes
+        </p>
+
+        <h1>Capacetes</h1>
+
+        <p class="quantidade-resultados">
+            3 produtos encontrados
+        </p>
+
+        <div class="grupo-filtro">
+
+            <h3>Marca</h3>
+
+            <label>
+                <input type="checkbox">
+                Fly
+            </label>
+
+            <label>
+                <input type="checkbox">
+                ASX
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Juri
+            </label>
+
+        </div>
+
+        <div class="grupo-filtro">
+
+            <h3>Faixa de preço</h3>
+
+            <label>
+                <input type="checkbox">
+                Até R$ 500
+            </label>
+
+            <label>
+                <input type="checkbox">
+                R$ 500 a R$ 700
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Acima de R$ 700
+            </label>
+
+        </div>
+
+        <div class="grupo-filtro">
+
+            <h3>Tamanho</h3>
+
+            <label>
+                <input type="checkbox">
+                56
+            </label>
+
+            <label>
+                <input type="checkbox">
+                58
+            </label>
+
+            <label>
+                <input type="checkbox">
+                60
+            </label>
+
+        </div>
+
+    </aside>
+
+    <section class="conteudo-produtos">
+
+        <div class="topo-produtos">
+
+            <div>
+
+                <h2>Capacetes inteligentes</h2>
+
+                <p>
+                    Segurança e tecnologia para todos os os trajetos.
+                </p>
+
+            </div>
+
+            <div class="ordenacao">
+
+                <label for="ordenar">Ordenar por:</label>
+
+                <select id="ordenar">
+                    <option>Mais relevantes</option>
+                    <option>Menor preço</option>
+                    <option>Maior preço</option>
+                    <option>Mais vendidos</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="grade-produtos">
+
+            <!-- FLY -->
+
+            <a href="produto_fly.html" class="link-card">
+
+                <article class="card-produto">
+
+                    <button class="favorito">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <span class="desconto">10% OFF</span>
+
+                    <div class="imagem-produto">
+                        <img src="img/fly_capacete.png" alt="Capacete Fly V1">
+                    </div>
+
+                    <div class="informacoes-produto">
+
+                        <h3>Fly V1</h3>
+
+                        <p class="descricao-produto">
+                            Capacete inteligente com sensor de impacto integrado.
+                        </p>
+
+                        <div class="avaliacao">
+                            <i class="bi bi-star-fill"></i>
+                            <span>4.7</span>
+                            <span class="divisor"></span>
+                            <span>+500 vendidos</span>
+                        </div>
+
+                        <p class="preco-antigo">R$ 549,99</p>
+
+                        <div class="linha-preco">
+                            <strong>R$ 499,99</strong>
+                        </div>
+
+                        <p class="parcelamento">
+                            10x de R$ 49,99 sem juros
+                        </p>
+
+                        <p class="frete">
+                            Frete grátis
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </a>
+
+            <!-- ASX -->
+
+            <a href="produto_asx.html" class="link-card">
+
+                <article class="card-produto">
+
+                    <button class="favorito">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <div class="imagem-produto">
+                        <img src="img/capacete_asx.png" alt="Capacete ASX City Solid V1">
+                    </div>
+
+                    <div class="informacoes-produto">
+
+                        <h3>ASX City Solid V1</h3>
+
+                        <p class="descricao-produto">
+                            Conforto, resistência e conectividade em um único capacete.
+                        </p>
+
+                        <div class="avaliacao">
+                            <i class="bi bi-star-fill"></i>
+                            <span>4.8</span>
+                            <span class="divisor"></span>
+                            <span>+8.000 vendidos</span>
+                        </div>
+
+                        <div class="linha-preco">
+                            <strong>R$ 699,99</strong>
+                        </div>
+
+                        <p class="parcelamento">
+                            10x de R$ 69,99 sem juros
+                        </p>
+
+                        <p class="frete">
+                            Frete grátis
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </a>
+
+            <!-- JURI -->
+
+            <a href="produto_juri.html" class="link-card">
+
+                <article class="card-produto">
+
+                    <button class="favorito">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <span class="desconto">15% OFF</span>
+
+                    <div class="imagem-produto">
+                        <img src="img/capacete_juri.png" alt="Capacete Juri V2">
+                    </div>
+
+                    <div class="informacoes-produto">
+
+                        <h3>Capacete Juri V2</h3>
+
+                        <p class="descricao-produto">
+                            Edição especial com design exclusivo e sensor inteligente.
+                        </p>
+
+                        <div class="avaliacao">
+                            <i class="bi bi-star-fill"></i>
+                            <span>4.7</span>
+                            <span class="divisor"></span>
+                            <span>+19.000 vendidos</span>
+                        </div>
+
+                        <p class="preco-antigo">R$ 699,99</p>
+
+                        <div class="linha-preco">
+                            <strong>R$ 599,99</strong>
+                        </div>
+
+                        <p class="parcelamento">
+                            10x de R$ 59,99 sem juros
+                        </p>
+
+                        <p class="frete">
+                            Frete grátis
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-coluna">
+
+            <h3>Sobre</h3>
+
+            <a href="sobre_nos.html">Nossa história</a>
+            <a href="sobre_nos.html">Quem somos</a>
+            <a href="sobre_nos.html">Nossa missão</a>
+
+        </div>
+
+        <div class="footer-coluna">
+
+            <h3>Produtos</h3>
+
+            <a href="produto_fly.html">Fly V1</a>
+            <a href="produto_asx.html">ASX City Solid</a>
+            <a href="produto_juri.html">Juri V2</a>
+            <a href="capacetes.html">Todos os produtos</a>
+
+        </div>
+
+        <div class="footer-coluna">
+
+            <h3>Contato</h3>
+
+            <a href="https://www.instagram.com/" target="_blank">Instagram </a>
+            <a href="https://www.facebook.com/?locale=pt_BR" target="_blank">Facebook</a>
+            <a href="https://github.com/?locale=pt-br" target="_blank">GitHub</a>
+
+        </div>
+
+        <div class="footer-coluna">
+
+            <h3>Suporte</h3>
+
+            <a href="suporte.html">Central de ajuda</a>
+            <a href="suporte.html">Status do pedido</a>
+            <a href="suporte.html">Trocas e devoluções</a>
+
+        </div>
+
+    </div>
+
+    <div class="linha-footer"></div>
+
+    <div class="footer-inferior">
+
+        <p>
+            © 2026 CapCode LTDA. Todos os direitos reservados.
+        </p>
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>

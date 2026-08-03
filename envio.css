@@ -1,0 +1,228 @@
+/* CONTAINER */
+.container-envio{
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:60px 20px;
+}
+
+/* CARD */
+.card-envio{
+
+    width:750px;
+
+    background:#091423;
+
+    border:1px solid #263653;
+
+    border-radius:20px;
+
+    padding:45px;
+}
+
+.card-envio h1{
+
+    color:white;
+
+    font-size:50px;
+
+    margin-bottom:10px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.card-envio p{
+
+    color:#AAB6C5;
+
+    margin-bottom:40px;
+
+    font-size:18px;
+}
+
+
+/* FORMULARIO */
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.linha{
+
+    display:flex;
+
+    gap:20px;
+}
+
+.linha input{
+
+    flex:1;
+}
+
+input[type=text]{
+
+    width:100%;
+
+    height:60px;
+
+    background:#111827;
+
+    border:1px solid #2E3E58;
+
+    border-radius:12px;
+
+    padding:0 18px;
+
+    color:white;
+
+    font-size:17px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input[type=text]:focus{
+
+    border:1px solid #00AEEF;
+}
+
+
+/* METODO DE ENTREGA */
+
+.entrega{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-top:15px;
+
+    padding:20px;
+
+    border:1px solid #263653;
+
+    border-radius:15px;
+
+    background:#111827;
+}
+
+.entrega input{
+
+    transform:scale(1.4);
+
+    accent-color:#00AEEF;
+}
+
+.entrega h3{
+
+    color:white;
+
+    margin-bottom:5px;
+}
+
+.entrega span{
+
+    color:#AAB6C5;
+}
+
+
+/* BOTAO */
+
+.btn-continuar{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    width:340px;
+    height:60px;
+
+    background:#0067D8;
+    color:white;
+
+    text-decoration:none;
+    font-size:20px;
+    font-weight:700;
+
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.btn-continuar:hover{
+    background:#0087ff;
+    transform:translateY(-3px);
+    box-shadow:0 0 18px rgba(0,174,239,.4);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width:760px){
+
+    .container-envio{
+        padding:20px;
+    }
+
+    .card-envio{
+        width:100%;
+        padding:30px 20px;
+    }
+
+    .card-envio h1{
+        font-size:34px;
+        flex-wrap:wrap;
+    }
+
+    .card-envio p{
+        font-size:16px;
+        margin-bottom:30px;
+    }
+
+    
+    .linha{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    
+    input[type="text"]{
+        width:100%;
+        height:55px;
+        font-size:16px;
+        padding:0 18px;
+    }
+
+    
+    .entrega{
+        align-items:center;
+        padding:18px;
+    }
+
+    .entrega h3{
+        font-size:18px;
+    }
+
+    .entrega span{
+        font-size:14px;
+    }
+
+    
+    .btn-continuar{
+        width:100%;
+        height:55px;
+        font-size:18px;
+    }
+
+}

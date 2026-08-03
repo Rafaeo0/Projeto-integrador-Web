@@ -1,0 +1,372 @@
+/* HERO */
+
+.hero-sobre{
+
+    width:100%;
+    min-height:90vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:flex-start;
+
+    padding:0 10%;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,11,31,.92) 0%,
+        rgba(0,11,31,.82) 30%,
+        rgba(0,11,31,.55) 55%,
+        rgba(0,11,31,.15) 100%
+    ),
+    url("../img/estrada-motoqueiro.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow:hidden;
+
+}
+
+.hero-sobre h1{
+
+    max-width:650px;
+
+    color:#F5F5F5;
+
+    font-size:82px;
+
+    font-weight:800;
+
+    line-height:1.05;
+
+    margin-bottom:30px;
+
+    animation:subirHero 1s ease;
+
+}
+
+.hero-sobre p{
+
+    max-width:540px;
+
+    color:#D8D8D8;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    animation:subirHero 1.2s ease;
+
+}
+
+@keyframes subirHero{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* CONTAINER */
+
+.sobre{
+
+    width:100%;
+
+    background:#000B1F;
+
+}
+
+/* BLOCOS */
+
+.bloco-sobre{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    padding:120px 40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:80px;
+
+}
+
+
+
+/* IMAGEM */
+
+.imagem-sobre,
+.texto-sobre{
+
+    flex:1;
+
+}
+
+.imagem-sobre img{
+
+    width:100%;
+
+    border-radius:18px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.imagem-sobre img:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* TEXTO */
+
+.texto-sobre{
+
+    flex:1;
+
+}
+
+.texto-sobre span{
+
+    color:#00AEEF;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+.texto-sobre h2{
+
+    margin:15px 0 30px;
+
+    color:#F5F5F5;
+
+    font-size:54px;
+
+    line-height:1.1;
+
+}
+
+.texto-sobre p{
+
+    color:#CFCFCF;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* VALORES */
+
+.valores{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    padding:100px 40px;
+
+    text-align:center;
+
+}
+
+.valores h2{
+
+    color:#F5F5F5;
+
+    font-size:50px;
+
+    margin-bottom:70px;
+
+}
+
+.cards-valores{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.card-valor{
+
+    background:#061427;
+
+    border:2px solid rgba(0,174,239,.15);
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    transition:.35s;
+
+}
+
+.card-valor:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#00AEEF;
+
+    box-shadow:0 0 30px rgba(0,174,239,.20);
+
+}
+
+.card-valor i{
+
+    font-size:48px;
+
+    color:#00AEEF;
+
+    margin-bottom:25px;
+
+}
+
+.card-valor h3{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+.card-valor p{
+
+    color:#CFCFCF;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* ESTATÍSTICAS */
+
+.numeros{
+
+    max-width:1300px;
+
+    margin:80px auto;
+
+    padding:70px 20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.numeros h2{
+
+    color:#00AEEF;
+
+    font-size:55px;
+
+}
+
+.numeros span{
+
+    color:#CFCFCF;
+
+    display:block;
+
+    margin-top:10px;
+
+    font-size:18px;
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    .bloco-sobre{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .reverso{
+
+        flex-direction:column;
+
+    }
+
+    .texto-sobre h2{
+
+        font-size:38px;
+
+    }
+
+    .cards-valores{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .numeros{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:40px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .hero-sobre h1{
+
+        font-size:46px;
+
+    }
+
+    .hero-sobre p{
+
+        font-size:18px;
+
+    }
+
+    .numeros{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

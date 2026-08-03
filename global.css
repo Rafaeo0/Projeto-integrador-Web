@@ -1,0 +1,190 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #000B1F;
+    font-family: "Manrope", sans-serif;
+}
+
+.logo img{
+    width: 150px;
+    height: auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+
+    height: 70px;
+
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.menu{
+    display: flex;
+    gap: 78px;
+
+    list-style: none;
+}
+
+.menu a{
+    position: relative;
+
+    text-decoration: none;
+    color: white;
+
+    font-weight: 600;
+}
+
+.menu a::after{
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -10px;
+
+    width: 0;
+    height: 3px;
+
+    background-color: #00AEEF;
+
+    transition: width .3s ease;
+}
+
+.menu a:hover::after,
+.menu .ativo::after{
+    width: 100%;
+}
+
+.icones{
+    display: flex;
+    gap: 20px;
+}
+
+.icones a{
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 24px;
+}
+
+
+/* RODAPE */
+
+footer{
+    background-color: #181818;
+
+    padding: 60px 70px 30px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 40px;
+}
+
+.footer-coluna{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-coluna h3{
+    color: white;
+
+    font-size: 22px;
+
+    margin-bottom: 25px;
+}
+
+.footer-coluna a{
+    color: #C9D4DE;
+
+    text-decoration: none;
+
+    margin-bottom: 16px;
+
+    transition: .3s;
+}
+
+.footer-coluna a:hover{
+    color: #00AEEF;
+}
+
+.linha-footer{
+    height: 1px;
+
+    background-color: #2B4A82;
+
+    margin: 35px 0 25px;
+}
+
+.footer-inferior{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-inferior p{
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width:760px){
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        height: auto;
+        padding: 20px;
+    }
+
+    
+    .logo img{
+        width: 120px;
+    }
+
+    
+    .menu{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 15px 30px;
+    }
+
+    .menu li{
+        list-style: none;
+    }
+
+    .menu a{
+        font-size: 17px;
+        white-space: nowrap; 
+    }
+
+    
+    .icones{
+        display: flex;
+        gap: 30px;
+    }
+
+    .icones i{
+        font-size: 28px;
+    }
+
+}

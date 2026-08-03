@@ -1,0 +1,383 @@
+
+.pagina-capacetes{
+    display: flex;
+    gap: 35px;
+
+    padding: 20px 60px 90px;
+
+    background: #000B1F;
+}
+
+
+/* FILTROS */
+
+.filtros{
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.caminho{
+    color: #7F8C9A;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.filtros h1{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.quantidade-resultados{
+    color: #9EABB8;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.grupo-filtro{
+    padding: 24px 0;
+
+    border-top: 1px solid #19324D;
+}
+
+.grupo-filtro h3{
+    color: white;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.grupo-filtro label{
+    display: block;
+
+    color: #B8C4CF;
+
+    margin-bottom: 14px;
+
+    cursor: pointer;
+}
+
+.grupo-filtro input{
+    margin-right: 10px;
+
+    accent-color: #00AEEF;
+}
+
+
+/* CONTEÚDO */
+
+.conteudo-produtos{
+    flex: 1;
+}
+
+.topo-produtos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.topo-produtos h2{
+    color: white;
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.topo-produtos p{
+    color: #9EABB8;
+}
+
+.ordenacao{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #B8C4CF;
+}
+
+.ordenacao select{
+    padding: 10px 14px;
+
+    background: #081D35;
+    color: white;
+
+    border: 1px solid #1F458A;
+    border-radius: 8px;
+
+    outline: none;
+}
+
+
+/* GRADE */
+
+.grade-produtos{
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+/* CARD */
+
+.card-produto{
+    position: relative;
+
+    background: #071527;
+
+    border: 1px solid #163B5C;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.card-produto:hover{
+    transform: translateY(-6px);
+
+    border-color: #00AEEF;
+
+    box-shadow: 0 15px 35px rgba(0, 174, 239, 0.15);
+}
+
+
+/* IMAGEM */
+
+.imagem-produto{
+    height: 260px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #06111F;
+
+    border-bottom: 1px solid #163B5C;
+}
+
+.imagem-produto img{
+    width: 85%;
+    height: 220px;
+
+    object-fit: contain;
+
+    transition: 0.3s;
+}
+
+.card-produto:hover .imagem-produto img{
+    transform: scale(1.05);
+}
+
+
+/* FAVORITO */
+
+.favorito{
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid #00AEEF;
+    border-radius: 50%;
+
+    background: rgba(0, 11, 31, 0.8);
+    color: #00AEEF;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    z-index: 2;
+}
+
+.favorito:hover{
+    background: #00AEEF;
+    color: white;
+}
+
+
+/* DESCONTO */
+
+.desconto{
+    position: absolute;
+
+    top: 18px;
+    left: 15px;
+
+    background: #0067D8;
+    color: white;
+
+    padding: 6px 10px;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    z-index: 2;
+}
+
+
+/* INFORMAÇÕES */
+
+.informacoes-produto{
+    padding: 22px;
+}
+
+.informacoes-produto h3{
+    color: white;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+.descricao-produto{
+    min-height: 45px;
+
+    color: #AAB7C4;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    margin-bottom: 18px;
+}
+
+.avaliacao{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #C9D4DE;
+
+    font-size: 13px;
+
+    margin-bottom: 18px;
+}
+
+.avaliacao i{
+    color: #00AEEF;
+}
+
+.divisor{
+    width: 1px;
+    height: 18px;
+
+    background: #29435E;
+}
+
+.preco-antigo{
+    color: #7F8C9A;
+
+    font-size: 13px;
+
+    text-decoration: line-through;
+
+    margin-bottom: 4px;
+}
+
+.linha-preco strong{
+    color: white;
+
+    font-size: 27px;
+}
+
+.parcelamento{
+    color: #73AFFF;
+
+    font-size: 13px;
+
+    margin-top: 8px;
+}
+
+.frete{
+    color: #48D18B;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-top: 12px;
+}
+
+
+.link-card{
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width:760px){
+
+    
+    .pagina-capacetes{
+        display: block;
+        padding: 20px;
+    }
+
+   
+    .filtros{
+        width: 100%;
+        margin-bottom: 35px;
+    }
+
+    
+    .topo-produtos{
+        display: block;
+    }
+
+    .topo-produtos h2{
+        font-size: 32px;
+    }
+
+    .topo-produtos p{
+        margin-top: 8px;
+        margin-bottom: 25px;
+    }
+
+   
+    .ordenacao{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .ordenacao label{
+        font-size: 18px;
+    }
+
+    .ordenacao select{
+        width: 100%;
+    }
+
+    
+    .grade-produtos{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    
+    .card-produto{
+        width: 100%;
+    }
+
+    .imagem-produto{
+        height: 230px;
+    }
+
+    .imagem-produto img{
+        width: 80%;
+        height: auto;
+    }
+
+}

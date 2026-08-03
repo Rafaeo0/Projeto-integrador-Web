@@ -1,0 +1,390 @@
+
+/* Sucesso da compra */
+
+.sucesso{
+
+    width:85%;
+    margin:70px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+
+}
+
+/* LADO ESQUERDO */
+.esquerda{
+
+    width:45%;
+    text-align:center;
+
+}
+
+.esquerda i{
+
+    font-size:220px;
+    color:#2EA7F2;
+
+}
+
+.esquerda h1{
+
+    color:#2EA7F2;
+    font-size:52px;
+    font-weight:500;
+
+    margin-top:20px;
+
+}
+
+.esquerda p{
+
+    color:#d8d8d8;
+    margin-top:20px;
+    font-size:20px;
+
+}
+
+/* BOTOES */
+
+.botoes{
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+    align-items:center;
+
+    margin-top:45px;
+
+}
+
+.btn-azul{
+
+    width:260px;
+    height:60px;
+
+    background:#0067D8;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-size:20px;
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn-azul:hover{
+
+    background:#0088ff;
+    transform:translateY(-3px);
+
+}
+
+.btn-branco{
+
+    width:260px;
+    height:60px;
+
+    border:2px solid #777;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn-branco:hover{
+
+    border-color:#2EA7F2;
+    color:#2EA7F2;
+
+}
+
+.linha{
+
+    width:2px;
+    background:#555;
+    height:550px;
+
+}
+
+
+/* RESUMO */
+
+.direita{
+
+    width:40%;
+
+}
+
+.direita h2{
+
+    color:white;
+    font-size:34px;
+    margin-bottom:35px;
+
+}
+
+.item,
+.total{
+
+    display:flex;
+    justify-content:space-between;
+
+    color:white;
+
+    margin-bottom:28px;
+
+    font-size:22px;
+
+}
+
+.total{
+
+    color:#2EA7F2;
+    font-weight:bold;
+
+}
+
+.direita hr{
+
+    border:none;
+    height:1px;
+
+    background:#173b68;
+
+    margin:30px 0;
+
+}
+
+
+/* PRODUTOS RECOMENDADOS */
+
+.veja-mais{
+
+    margin-top:60px;
+
+}
+
+.veja-mais h2{
+
+    text-align:center;
+    color:#2EA7F2;
+
+}
+
+.produtos{
+
+    margin-top:35px;
+
+    display:flex;
+    justify-content:center;
+    gap:40px;
+
+}
+
+.produto{
+
+    text-decoration:none;
+    color:white;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.produto img{
+
+    width:160px;
+    height:160px;
+
+    object-fit:contain;
+
+    border:2px solid white;
+    border-radius:20px;
+
+    padding:15px;
+
+    transition:.3s;
+
+}
+
+.produto:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.produto:hover img{
+
+    border-color:#2EA7F2;
+    box-shadow:0 0 20px rgba(0,174,239,.35);
+
+}
+
+.produto h3{
+
+    margin-top:15px;
+    font-size:20px;
+
+}
+
+.produto p{
+
+    color:#2EA7F2;
+    margin-top:8px;
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width:760px){
+
+    
+    .sucesso{
+
+        width:100%;
+
+        padding:20px;
+
+        margin:30px 0;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:40px;
+
+    }
+
+    
+    .linha{
+        display:none;
+    }
+
+    
+    .esquerda,
+    .direita{
+
+        width:100%;
+
+    }
+
+    
+    .esquerda i{
+
+        font-size:120px;
+
+    }
+
+    
+    .esquerda h1{
+
+        font-size:36px;
+
+    }
+
+    
+    .esquerda p{
+
+        font-size:17px;
+
+    }
+
+    
+    .botoes{
+
+        width:100%;
+
+        margin-top:30px;
+
+    }
+
+    .btn-azul,
+    .btn-branco{
+
+        width:100%;
+
+        max-width:320px;
+
+        height:55px;
+
+        font-size:18px;
+
+    }
+
+    
+    .direita h2{
+
+        text-align:center;
+
+        font-size:28px;
+
+        margin-bottom:25px;
+
+    }
+
+    .item,
+    .total{
+
+        font-size:18px;
+
+    }
+
+    
+    .veja-mais{
+
+        margin-top:40px;
+
+    }
+
+    .veja-mais h2{
+
+        font-size:28px;
+
+    }
+
+    .produtos{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:30px;
+
+    }
+
+    .produto img{
+
+        width:130px;
+
+        height:130px;
+
+    }
+
+    .produto h3{
+
+        font-size:18px;
+
+    }
+
+}

@@ -1,0 +1,306 @@
+.compras{
+    width:95%;
+    margin:50px auto;
+}
+
+.pedido{
+
+    background:#061427;
+    border-radius:18px;
+
+    padding:25px 35px;
+    margin-bottom:40px;
+
+}
+
+.topo-pedido{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.info-produto h1{
+
+    color:white;
+    font-size:42px;
+    font-weight:600;
+
+}
+
+.lado-direito{
+
+    display:flex;
+    align-items:center;
+    gap:25px;
+
+}
+
+.lado-direito span{
+
+    color:white;
+    font-size:16px;
+
+}
+
+.lado-direito img{
+
+    width:80px;
+    height:80px;
+
+    object-fit:contain;
+
+    border:2px solid rgba(255,255,255,.4);
+    border-radius:50%;
+
+    padding:6px;
+
+}
+
+
+.status{
+
+    background:#061427;
+    border-radius:25px;
+
+    padding:50px;
+
+    margin-bottom:40px;
+
+}
+
+.status-entregue{
+
+    color:#00AEEF;
+    font-size:18px;
+    font-weight:600;
+
+}
+
+.status h2{
+
+    color:white;
+    margin-top:15px;
+
+    font-size:30px;
+    font-weight:500;
+
+}
+
+.status h2 span{
+
+    color:#0F78E8;
+
+}
+
+.status p{
+
+    margin-top:18px;
+
+    color:white;
+
+    font-size:18px;
+    line-height:32px;
+
+}
+
+.status p span{
+
+    color:#0F78E8;
+
+}
+
+.btn-comprar{
+
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-top:35px;
+
+    width:220px;
+    height:52px;
+
+    text-decoration:none;
+
+    color:white;
+
+    border:2px solid #777;
+    border-radius:10px;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.btn-comprar:hover{
+
+    border-color:#00AEEF;
+    color:#00AEEF;
+
+    transform:translateY(-3px);
+
+}
+
+/* AVALIAÇÃO */
+
+.avaliacao{
+
+    background:#061427;
+    border-radius:18px;
+
+    padding:30px 35px;
+
+    display:flex;
+    align-items:center;
+
+    gap:35px;
+
+}
+
+.avaliacao h2{
+
+    color:white;
+    font-size:26px;
+    font-weight:500;
+
+}
+
+/* ESTRELAS */
+
+.rating{
+
+    display:flex;
+    flex-direction:row-reverse;
+
+}
+
+.rating input{
+
+    display:none;
+
+}
+
+.rating label{
+
+    cursor:pointer;
+
+    color:#5b6472;
+
+    transition:.3s;
+
+}
+
+.rating label::before{
+
+    content:"★";
+
+    font-size:42px;
+
+    margin:0 6px;
+
+}
+
+.rating input:checked ~ label{
+
+    color:#00AEEF;
+
+}
+
+.rating label:hover,
+
+.rating label:hover ~ label{
+
+    color:#00AEEF;
+
+    transform:scale(1.15);
+
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width:760px){
+
+    .compras{
+        width:100%;
+        padding:20px;
+        margin:20px 0;
+    }
+
+    .pedido{
+        padding:20px;
+        border-radius:15px;
+        margin-bottom:25px;
+    }
+
+    .topo-pedido{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:20px;
+    }
+
+    .info-produto h1{
+        font-size:30px;
+    }
+
+    .lado-direito{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .lado-direito span{
+        font-size:15px;
+    }
+
+    .lado-direito img{
+        width:65px;
+        height:65px;
+    }
+
+    .status{
+        padding:25px 20px;
+        border-radius:15px;
+        margin-bottom:25px;
+    }
+
+    .status-entregue{
+        font-size:16px;
+    }
+
+    .status h2{
+        font-size:24px;
+    }
+
+    .status p{
+        font-size:15px;
+        line-height:28px;
+    }
+
+    .btn-comprar{
+        width:100%;
+        height:50px;
+        font-size:16px;
+    }
+
+    .avaliacao{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+        padding:25px 20px;
+        border-radius:15px;
+    }
+
+    .avaliacao h2{
+        font-size:22px;
+    }
+
+    .rating label::before{
+        font-size:34px;
+        margin:0 4px;
+    }
+
+}
