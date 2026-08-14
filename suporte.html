@@ -27,35 +27,53 @@
 
         <nav>
 
-            <a href="home.html" class="logo">
-                <img src="img/logo.png" alt="">
+    <div class="logo">
+        <a href="home.html">
+            <img src="img/logo.png" alt="CapCode">
+        </a>
+    </div>
+
+    <!-- Menu Hambúrguer -->
+    <div class="hamburguer">
+        ☰
+    </div>
+
+    <ul class="menu">
+
+        <li><a href="capacetes.html">Capacetes</a></li>
+        <li><a href="como_funciona.html">Como funciona</a></li>
+        <li><a href="sobre_nos.html">Sobre nós</a></li>
+        <li><a href="suporte.html" class="ativo">Suporte</a></li>
+
+        <!-- Apenas no celular -->
+        <li class="menu-mobile">
+            <a href="carrinho.html">
+                <i class="bi bi-cart2"></i>
+                Carrinho
             </a>
+        </li>
 
-            <ul class="menu">
+        <li class="menu-mobile">
+            <a href="perfil.html">
+                <i class="bi bi-person"></i>
+                Perfil
+            </a>
+        </li>
 
-                <li><a href="capacetes.html">Capacetes</a></li>
+    </ul>
 
-                <li><a href="como_funciona.html">Como funciona</a></li>
+    <!-- Apenas no desktop -->
+    <div class="icones">
+        <a href="carrinho.html">
+            <i class="bi bi-cart2"></i>
+        </a>
 
-                <li><a href="sobre_nos.html">Sobre nós</a></li>
+        <a href="perfil.html">
+            <i class="bi bi-person"></i>
+        </a>
+    </div>
 
-                <li><a href="suporte.html">Suporte</a></li>
-
-            </ul>
-
-            <div class="icones">
-
-                <a href="carrinho.html">
-                    <i class="bi bi-cart3"></i>
-                </a>
-
-                <a href="perfil.html">
-                    <i class="bi bi-person-fill"></i>
-                </a>
-
-            </div>
-
-        </nav>
+</nav>
 
     </header>
 
@@ -235,6 +253,6 @@
     </div>
 
 </footer>
-
+<script src="menu.js"></script>
 </body>
 </html>

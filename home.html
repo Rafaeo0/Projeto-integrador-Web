@@ -28,36 +28,67 @@
 
     <header>
     <nav>
-        <div class="logo">
-            <img src="logo.png" alt="CapCode">
-        </div>
 
-        <ul class="menu">
-            <li><a href="capacetes.html">Capacetes</a></li>
-            <li><a href="como_funciona.html">Como funciona</a></li>
-            <li><a href="sobre_nos.html">Sobre nós</a></li>
-            <li><a href="suporte.html">Suporte</a></li>
-        </ul>
+    <div class="logo">
+        <a href="home.html">
+            <img src="img/logo.png" alt="CapCode">
+        </a>
+    </div>
 
-        <div class="icones">
+     <div class="hamburguer">
+        ☰
+    </div>
+
+    <ul class="menu">
+
+        <li><a href="capacetes.html">Capacetes</a></li>
+        <li><a href="como_funciona.html">Como funciona</a></li>
+        <li><a href="sobre_nos.html">Sobre nós</a></li>
+        <li><a href="suporte.html">Suporte</a></li>
+
+        <li class="menu-mobile">
             <a href="carrinho.html">
-    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
-        <path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5M3.14 5l1.25 5h8.22l1.25-5zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0m9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/>
-    </svg>
-</a>
+                <i class="bi bi-cart2"></i>
+                Carrinho
+            </a>
+        </li>
 
-           <a href="perfil.html">
-    <svg xmlns="http://www.w3.org/2000/svg"
-         width="32"
-         height="32"
-         fill="currentColor"
-         class="bi bi-person-fill"
-         viewBox="0 0 16 16">
-        <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
-    </svg>
-</a>
-        </div>
-    </nav>
+        <li class="menu-mobile">
+            <a href="perfil.html">
+                <i class="bi bi-person-fill"></i>
+                Perfil
+            </a>
+        </li>
+
+    </ul>
+
+    <div class="icones">
+
+        <a href="carrinho.html">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 width="32"
+                 height="32"
+                 fill="currentColor"
+                 class="bi bi-cart2"
+                 viewBox="0 0 16 16">
+                <path d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5M3.14 5l1.25 5h8.22l1.25-5zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0m9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/>
+            </svg>
+        </a>
+
+        <a href="perfil.html">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 width="32"
+                 height="32"
+                 fill="currentColor"
+                 class="bi bi-person-fill"
+                 viewBox="0 0 16 16">
+                <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+            </svg>
+        </a>
+
+    </div>
+
+</nav>
 </header>
 
 
@@ -230,5 +261,6 @@
     </div>
 
 </footer>
+<script src="menu.js"></script>
 </body>
 </html>

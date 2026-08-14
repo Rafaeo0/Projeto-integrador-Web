@@ -22,7 +22,7 @@
 </head>
 <body>
 
-    <header>
+<header>
 
     <nav>
 
@@ -32,16 +32,46 @@
             </a>
         </div>
 
+        <!-- Botão do menu hambúrguer -->
+        <div class="hamburguer">
+            ☰
+        </div>
+
         <ul class="menu">
+
             <li><a href="capacetes.html" class="ativo">Capacetes</a></li>
             <li><a href="como_funciona.html">Como funciona</a></li>
             <li><a href="sobre_nos.html">Sobre nós</a></li>
             <li><a href="suporte.html">Suporte</a></li>
+
+            <!-- Aparecem apenas no celular -->
+            <li class="menu-mobile">
+                <a href="carrinho.html">
+                    <i class="bi bi-cart2"></i>
+                    Carrinho
+                </a>
+            </li>
+
+            <li class="menu-mobile">
+                <a href="perfil.html">
+                    <i class="bi bi-person"></i>
+                    Perfil
+                </a>
+            </li>
+
         </ul>
 
+        <!-- Ícones do desktop -->
         <div class="icones">
-            <a href="carrinho.html"><i class="bi bi-cart2"></i></a>
-            <a href="#"><i class="bi bi-person"></i></a>
+
+            <a href="carrinho.html">
+                <i class="bi bi-cart2"></i>
+            </a>
+
+            <a href="perfil.html">
+                <i class="bi bi-person"></i>
+            </a>
+
         </div>
 
     </nav>
@@ -372,6 +402,6 @@
 
 </footer>
 
-
+<script src="menu.js"></script>
 </body>
 </html>
