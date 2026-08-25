@@ -74,7 +74,7 @@
 }
 
 .miniatura.ativa{
-    border-color: #00AEEF;
+    border-color: #223a8a;
 }
 
 
@@ -211,12 +211,12 @@
 }
 
 .btn-comprar-produto{
-    background-color: #1474E7;
+    background-color: #222b7c;
     color: white;
 }
 
 .btn-comprar-produto:hover{
-    background-color: #2785F5;
+    background-color: #9faef5;
 
     transform: translateY(-3px);
 }
@@ -230,9 +230,9 @@
 }
 
 .btn-carrinho-produto:hover{
-    color: #00AEEF;
+    color: #4e69c0;
 
-    border-color: #00AEEF;
+    border-color: #243d91;
 }
 
 

@@ -5,7 +5,7 @@
 
     padding: 20px 60px 90px;
 
-    background: #000B1F;
+    background: #050616;
 }
 
 
@@ -124,9 +124,9 @@
 .card-produto{
     position: relative;
 
-    background: #071527;
+    background: #080d22;
 
-    border: 1px solid #163B5C;
+    border: 1px solid #101a42b2;
     border-radius: 12px;
 
     overflow: hidden;
@@ -137,9 +137,9 @@
 .card-produto:hover{
     transform: translateY(-6px);
 
-    border-color: #00AEEF;
+    border-color: #080822;
 
-    box-shadow: 0 15px 35px rgba(0, 174, 239, 0.15);
+    box-shadow: 0 15px 35px rgba(23, 34, 80, 0.582);
 }
 
 
@@ -152,9 +152,9 @@
     justify-content: center;
     align-items: center;
 
-    background: #06111F;
+    background: #060916;
 
-    border-bottom: 1px solid #163B5C;
+    border-bottom: 1px solid #0e142b;
 }
 
 .imagem-produto img{
@@ -182,7 +182,7 @@
     width: 40px;
     height: 40px;
 
-    border: 1px solid #00AEEF;
+    border: 1px solid #214197;
     border-radius: 50%;
 
     background: rgba(0, 11, 31, 0.8);
@@ -196,7 +196,7 @@
 }
 
 .favorito:hover{
-    background: #00AEEF;
+    background: #2b3588;
     color: white;
 }
 
@@ -209,7 +209,7 @@
     top: 18px;
     left: 15px;
 
-    background: #0067D8;
+    background: #071d58;
     color: white;
 
     padding: 6px 10px;

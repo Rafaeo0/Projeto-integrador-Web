@@ -29,10 +29,10 @@
 
     padding: 20px;
 
-    border: 1px solid #1d2b42;
+    border: 1px solid #0e1520;
     border-radius: 15px;
 
-    background: #07111f;
+    background: #050616;
 }
 
 .produto{
@@ -47,9 +47,9 @@
 
     border-radius: 20px;
 
-    background: #07111f;
+    background: #050616;
 
-    border: 1px solid #1d2b42;
+    border: 1px solid #0f1622;
 
     transition: .3s;
 }
@@ -58,9 +58,9 @@
 
     transform: translateY(-4px);
 
-    border-color:#00AEEF;
+    border-color:#232a81;
 
-    box-shadow:0 10px 30px rgba(0,174,239,.15);
+    box-shadow:0 10px 30px rgba(16, 21, 80, 0.664);
 }
 
 .produto-esquerda{
@@ -147,7 +147,7 @@
     width:45px;
     height:45px;
 
-    background:#0067D8;
+    background:#101442;
 
     color:white;
 
@@ -175,14 +175,14 @@
     justify-content:center;
     align-items:center;
 
-    background:#0d1f35;
+    background:#050616;
 
     color:white;
 
     font-size:24px;
 
-    border-top:1px solid #0067D8;
-    border-bottom:1px solid #0067D8;
+    border-top:1px solid #101550;
+    border-bottom:1px solid #101550;
 }
 
 
@@ -214,7 +214,7 @@
 
     flex:1;
 
-    background:#07111f;
+    background:#050616;
 
     border:1px solid #1d2b42;
 
@@ -280,7 +280,7 @@
     width: 100%;
     height: 60px;
 
-    background: #0067D8;
+    background: #14195f;
 
     border-radius: 15px;
 
@@ -295,11 +295,11 @@
 
 .btn-finalizar:hover{
 
-    background:#1382fa;
+    background:#101550;
 
     transform:translateY(-3px);
 
-    box-shadow:0 10px 25px rgba(0,174,239,.35);
+    box-shadow:0 10px 25px rgba(16, 21, 80, 0.35);
 }
 
 
@@ -332,7 +332,7 @@
 }
 
 .pay:hover{
-    border-color: #00AEEF;
+    border-color: #101550;
     transform: translateY(-3px);
 }
 

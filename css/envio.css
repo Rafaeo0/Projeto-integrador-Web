@@ -13,9 +13,9 @@
 
     width:750px;
 
-    background:#091423;
+    background:#050616;
 
-    border:1px solid #263653;
+    border:1px solid #1b1e41;
 
     border-radius:20px;
 
@@ -149,7 +149,7 @@ input[type=text]:focus{
     width:340px;
     height:60px;
 
-    background:#0067D8;
+    background:#242b81;
     color:white;
 
     text-decoration:none;
@@ -162,9 +162,9 @@ input[type=text]:focus{
 }
 
 .btn-continuar:hover{
-    background:#0087ff;
+    background:#313785;
     transform:translateY(-3px);
-    box-shadow:0 0 18px rgba(0,174,239,.4);
+    box-shadow:0 0 18px rgba(47, 50, 97, 0.4);
 }
 
 /* RESPONSIVIDADE */

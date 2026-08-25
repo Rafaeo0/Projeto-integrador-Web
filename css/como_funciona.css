@@ -2,7 +2,7 @@
 
     width:100%;
 
-    background:#000B1F;
+    background:#050616;
 
     padding:120px 10%;
 
@@ -22,7 +22,7 @@
 
 .funciona span{
 
-    color:#00AEEF;
+    color:#1a43c9;
 
 }
 
@@ -96,7 +96,7 @@
 
     border-radius:22px;
 
-    background:#061427;
+    background:rgba(8, 15, 43, 0.65);
 
     border:1px solid rgba(0,174,239,.15);
 
@@ -108,7 +108,7 @@
 
     transform:translateX(12px);
 
-    border-color:#00AEEF;
+    border-color:#374194;
 
     box-shadow:0 0 25px rgba(0,174,239,.15);
 
@@ -118,7 +118,7 @@
 
     font-size:52px;
 
-    color:#00AEEF;
+    color:#5173e2;
 
     min-width:60px;
 

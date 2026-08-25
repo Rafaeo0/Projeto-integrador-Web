@@ -114,13 +114,13 @@
 /* PIX */
 
 #pix:checked + .metodo{
-    background:#091a34;
-    border-left:6px solid #00AEEF;
+    background:#050616;
+    border-left:6px solid #2c3069;
     box-shadow:0 0 20px rgba(0,174,239,.25);
 }
 
 #pix:checked + .metodo .radio{
-    border-color:#00AEEF;
+    border-color:#32469e;
 }
 
 #pix:checked + .metodo .radio::after{
@@ -146,7 +146,7 @@
 }
 
 #boleto:checked + .metodo .radio{
-    border-color:#00AEEF;
+    border-color:#32469e;
 }
 
 #boleto:checked + .metodo .radio::after{
@@ -172,7 +172,7 @@
 }
 
 #cartao:checked + .metodo .radio{
-    border-color:#00AEEF;
+    border-color:#32469e;
 }
 
 #cartao:checked + .metodo .radio::after{
