@@ -129,16 +129,53 @@ footer{
 }
 
 .footer-inferior{
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 60px;
 }
 
-.footer-inferior p{
-    color:white;
-    font-size:15px;
-    font-weight:600;
+.footer-logo-final{
+    position: absolute;
+    left: 0;
 }
+
+.footer-logo-final img{
+    width: 130px;
+    height: auto;
+}
+
+.footer-copy{
+    text-align: center;
+}
+
+.footer-copy p{
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.footer-topo{
+    width: 100%;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:flex-start;
+    text-align:left;
+ 
+    margin-bottom:25px;
+}
+ 
+.footer-topo img{
+    width:140px;
+    margin-bottom:20px;
+}
+ 
+
 
 /* RESPONSIVIDADE */
 
